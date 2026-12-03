@@ -1,0 +1,7 @@
+from pathlib import Path
+from PIL import Image
+p=Path("/mnt/data/files/ai_guardian_professional_red_slate_gold.html")
+html=p.read_text()
+imgp=Path("/mnt/data/WhatsApp Image 2026-12-03 at 11.11.14 AM(1).jpeg")
+im=Image.open(imgp)
+len(html), im.size, im.mode, html[:1000]
